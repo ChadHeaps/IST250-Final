@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+body {
+    background-color: #96befd;
+    background: linear-gradient(121deg, #cde0ff, #5b98fc);
+    color: #183b58;
+}
+
+header {
+    background: linear-gradient(#6493e1, #4682e3);
+    padding: 0px 12px 12px 12px;
+    text-align: center;
+    border-radius: 12px;
+    border: #183b58 1px solid;
+}
+
+header span {
+    font-family: "Playfair Display";
+    font-size: 60px;
+}
+
+header a {
+    text-decoration: none;
+}
+
+header h1 {
+    color: #183b58;
+    font-size: 54px;
+    font-family: "Raleway", "Times New Roman";
+    letter-spacing: 2.5px;
+}
+
+header > nav > .siteButton {
+    display: inline-block;
+    font-size: 20px;
+    background-color: #9fbffc;
+    background: linear-gradient(#9fbffc, #b4caf3);
+    padding: 13px 30px;
+    border-radius: 10px;
+    margin-right: 20px;
+    text-decoration: none;
+    color: #183b58;
+    border: #183b58 0.5px solid;
+    transition: transform 0.2s ease; 
+}
+
+header > nav > .siteButton:hover {
+    background-color: #9eb5de;
+    transform: scale(1.2);
+}
+
+header > nav > .siteButton:active {
+    background-color: #87a8e2;
+    transform: skewX(-5deg);;
+}
+
+@media all and (max-width: 600px) {
+    header h1 {
+        font-size: 20px;
+    }
+
+    header > nav > .siteButton {
+        font-size: 12px;
+        margin-top: 10px;
+    }
+
+    header > nav > #reachOut {
+        display: none;
+    } 
+}
+
+@media all and (max-width: 800px) {
+    header h1 {
+        font-size: 20px;
+    }
+
+    header > nav > .siteButton {
+        font-size: 12px;
+        margin-top: 10px;
+    }
+
+    header > nav > #reachOut {
+        display: none;
+    } 
+}

@@ -1,0 +1,209 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+/* Code For index.html | Start */
+.mainHeader h2 {
+    font-family: "Raleway", 'Times New Roman';
+    margin-top: 60px;
+    text-align: center;
+    font-size: 35px;
+}
+
+.mainHeader p {
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: 80px;
+    font-family: "Times New Roman";
+}
+
+.mainBody > .subHeading {
+    font-size: 35px;
+    margin-left: 100px;
+}
+
+.mainBody h3 {
+    font-family: "Times New Roman";
+    font-size: 30px;
+    margin-left: 110px;
+    
+}
+
+.mainBody p {
+    font-size: 20px;
+    margin-left: 110px;
+    max-width: 60%;
+    padding-bottom: 40px;
+}
+
+.mainBody .mediaImg {
+    width: 300px;
+    float: left;
+    margin-left: 130px;
+    margin-right: 20px;
+    border-radius: 12px;
+    border: #183b58 1px solid;
+}
+
+.mainBody .mediaImg:hover {
+    filter: brightness(1.1);
+}
+
+@media all and (max-width: 600px) {
+    .mainHeading .subHeading {
+        font-size: 12px;
+        text-align: center ;
+    }
+
+    .mainBody .mediaImg {
+        width: 150px;
+        margin-left: 0px;
+    }
+
+    
+}
+
+@media all and (max-width: 800px) {
+   .mainBody .mediaImg {
+        width: 150px;
+        margin-left: 100px;
+    } 
+}
+
+/*  Code for index.html | End */
+
+/* Code for backlog.html | Start */
+.mainBody ol {
+    font-size: 25px;
+    font-family: "Times New Roman";
+    margin-left: 120px;
+}
+
+.mainBody #innerList {
+    margin-left: 10px;
+}
+
+img {
+    width: 400px;
+    margin-left: 100px;
+}
+
+
+@media all and (max-width: 600px) {
+    #progressionBar{
+        display: none;
+    }
+
+    .mainBody ol, .mainBody #innerList {
+        margin-left: 0pc;
+    }
+
+    .currentlyPlaying {
+        position: relative;
+        right: 35px;
+        
+    }
+}
+
+/* Code for backlog.html | End */
+
+/* Code for reviewRequest.html | Start*/
+.mainBody form {
+    background: linear-gradient(#86acea, #4682e3);
+    text-align: center;
+    border-radius: 12px;
+    border: #183b58 1px solid;
+    font-size: 20px;
+    
+}
+
+.mainBody input, .mainBody select {
+    margin-bottom: 20px;
+}
+
+.mainBody button {
+    display: inline-block;
+    font-size: 20px;
+    background-color: #9fbffc;
+    background: linear-gradient(#9fbffc, #b4caf3);
+    padding: 13px 30px;
+    border-radius: 10px;
+    margin-right: 20px;
+    text-decoration: none;
+    color: #183b58;
+    border: #183b58 0.5px solid;
+    margin: 30px;
+}
+
+.mainTable h3 {
+    text-align: center;
+    font-family: "Playfair Display";
+    font-size: 40px;
+}
+
+.mainTable p {
+    font-size: 30px;
+    margin-left: 70px;
+}
+
+.mainTable table {
+    text-align: center;
+    font-size: 20px;
+    margin-left: 45px;
+    margin-top: 55px;
+}
+
+.mainTable td, .mainTable th {
+    padding: 8px;
+}
+
+.mainTable th {
+    border-bottom: #183b58 solid 2px;
+}
+
+.mainTable #response{
+    width: 90%;
+}
+
+@media all and (max-width: 600px) {
+    textarea {
+        width: 60%;
+    }
+
+    .mainTable {
+        display: none;
+    }
+}
+
+@media all and (max-width: 800px) {
+   table {
+        margin-right: 60px;
+    } 
+}
+/* Code for reviewRequest.html | End*/
+
+/* Code for contactUs.html | Start */
+.contactForm {
+    position: relative;
+    width: 60%;
+    top: 20px;
+    left: 300px;
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+
+#contactResponse {
+    position: relative;
+    text-align: center;
+    font-size: 25px;
+    left: 188px;
+}
+/* Code for contactUs.html | End */
+
+/* Code for About.html | Start */
+@media all and (max-width: 600px) {
+    .mobileCentering {
+        position: relative;
+        right: 20px;
+    }
+}
+/* Code for About.html | End */

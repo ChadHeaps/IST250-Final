@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+footer {
+    background-color: #6493e1;
+    background: linear-gradient(#4682e3,#6493e1);
+    padding: 0px 12px 12px 12px;
+    text-align: center;
+    border-radius: 12px;
+    border: #183b58 1px solid;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-areas: "contactUs logo requestMore";
+    margin-top: 30px;
+}
+
+footer a {
+    display: inline-block;
+    font-size: 15px;
+    background-color: #9fbffc;
+    background: linear-gradient(#9fbffc, #b4caf3);
+    padding: 13px 30px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #183b58;
+    border: #183b58 0.5px solid;
+    transition: transform 0.2s ease; 
+}
+
+#contactUs {
+    grid-area: contactUs;
+    margin-top: 10px;
+}
+
+#contactUs p {
+    font-size: 14px;
+}
+
+#logo {
+    grid-area: logo;
+    font-size: 25px;
+    font-family: "Playfair Display";
+}
+
+#logo span {
+    font-family: "Raleway", 'Times New Roman';
+    font-size: 25px;
+}
+
+#requestMore {
+    margin-top: 40px;
+    grid-area: requestMore;
+}
+
+@media all and (max-width: 600px) {
+    footer{
+        grid-template-columns: 1fr;
+        grid-template-areas:"logo"
+                            "requestMore"
+                            "contactUs";
+    }
+
+    #logo {
+        font-size: 20px;
+    }
+
+    #requestMore {
+        margin-top: 0px;
+    }
+}
